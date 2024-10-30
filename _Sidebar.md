@@ -1,4 +1,5 @@
 - [Home](Home)
+- [Schedule](https://docs.google.com/spreadsheets/d/1lTLDsxXLGgOcN8o1754BepCgyUn6s7rxB5DysKZ1KgQ/edit?gid=1533464390#gid=1533464390)
 - [회의록](회의록)
     - [0차 회의](0차-회의)
     - [1차 회의](1차-회의)
