@@ -1,0 +1,1 @@
+![Critical Path](images/sprint2_critical_path.png)

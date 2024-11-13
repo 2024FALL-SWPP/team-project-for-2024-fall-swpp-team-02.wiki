@@ -1,0 +1,66 @@
+digraph G {
+	// graph [ranksep=0];
+    node [shape=record];
+
+    R16 [label="{스프린트 2 시작 회의|0.5}"]
+    R17 [label="{로봇 캐릭터 리깅 & 애니메이션|6}", color=blue]
+    R18 [label="{쓰레기 및 쓰레기통 아이템 모델링|4}", color=blue]
+    R19 [label="{인게임 UI 디자인|3}"]
+    R20 [label="{쓰레기 줍기 기능 구현|1}"]
+    R21 [label="{쓰레기 던지기 기능 구현|2}", color=blue]
+    R22 [label="{쓰레기통 기능 구현|1}"]
+    R23 [label="{시작 화면 구현|1}"]
+    R24 [label="{목적지 구현|1}"]
+    R25 [label="{레벨 실패 구현|1}"]
+    R26 [label="{정적 장애물, 배터리팩 아이템 모델링|3}"]
+    R27 [label="{맵 디자인 (타일과 장애물 이용)|3}"]
+    R28 [label="{인게임 UI 구현|2}"]
+    R29 [label="{정적 장애물 상호작용 구현|2}"]
+    R30 [label="{배터리팩 구현|1}"]
+    R31 [label="{Persistence Storage 학습|1}"]
+    R32 [label="{스프린트 2 회고 회의|0.5}"]
+    // R33 [label="{일별 태스크 진행 요약 작성 (스프린트 1)|0.5}"]
+    // R34 [label="{플레이어 이동 구현|1}"]
+    // R35 [label="{레벨 선택 화면 구현|1}"]
+    // R36 [label="{레벨 클리어 화면 제작|1}"]
+    R37 [label="{카메라 이동 구현|1}"]
+    // R38 [label="{디자인 패턴 선정|1}"]
+    // R39 [label="{일별 태스크 진행 요약 작성 (스프린트 2)|0.5}"]
+    // R40 [label="{Critical Path 분석|1}"]
+    // R41 [label="{진척도 Update, 리스크 분석 (1주차)|2}"]
+    // R42 [label="{진척도 Update, 리스크 분석 (2주차)|2}"]
+
+    R16 -> R17 [color=blue]
+    R16 -> R18 [color=blue]
+    R16 -> R19
+    R16 -> R23
+    R16 -> R24
+    R16 -> R26
+    R16 -> R31
+    R16 -> R37
+    
+    R17 -> R32 [color=blue]
+    R20 -> R32
+    R21 -> R32 [color=blue]
+    R22 -> R32
+    R28 -> R32
+    R23 -> R32
+    R24 -> R32
+    R29 -> R32
+    R30 -> R32
+    R31 -> R32
+    R27 -> R32
+
+    R26 -> R29
+    R26 -> R30
+
+    R18 -> R20
+    R18 -> R21 [color=blue]
+    R18 -> R22
+
+    R19 -> R28
+
+    R37 -> R25
+    R25 -> R27
+    
+}
