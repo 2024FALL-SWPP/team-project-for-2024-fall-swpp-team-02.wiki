@@ -1,0 +1,88 @@
+digraph {
+    node [shape=record]
+    S [label="{스프린트 3 시작 회의|{이상규|1}}"]
+    C1R44 [label="{쓰레기 줍기 기능 구현|{김동욱|1}}"]
+    C1R45 [label="{플레이어 애니메이션 적용|{이선재|3}}"]
+    C1R46 [label="{배터리팩 아이템 구현|{김동욱|2}}"]
+    C1R47 [label="{목적지 타일 제작|{이정민|1}}"]
+    C1R48 [label="{목적지 구현|{이정민|1}}"]
+    C1R49 [label="{Persistent Storage 테스팅|{이상규|1}}"]
+    C1R53 [label="{디자인 패턴 논의|{이상규|1}}"]
+
+    subgraph cluster_checkpoint_1 {
+        label="Checkpoint 1"
+        S -> C1R53 -> C1R44
+        S -> C1R47 -> C1R48
+        S -> C1R45
+        S -> C1R49
+        S -> C1R46
+
+    }
+
+    
+    subgraph checkpoint_2 {
+        label="checkpoint 2"
+        node [color="blue"]
+        C2R54 [label="{레벨 1 설계 및 제작|{김동욱|2}}"]
+        C2R55 [label="{쓰레기 버리기, 큐 돌리기 기능 구현|{김준원|2}}"]
+    C2R56 [label="{인게임 UI 구현|{이정민|1}}"]
+    C2R57 [label="{파티클 효과 제작|{김동욱|1}}"]
+    C2R58 [label="{음향 효과 제작 또는 선정|{김준원|1}}"]
+    C2R59 [label="{레벨 2용 타일 제작|{이선재|2}}"]
+    C2R60 [label="{레벨 3용 타일 제작|{이선재|2}}"]
+    C2R61 [label="{실시간 점수, 최종 점수 계산|{이정민|1}}"]
+    C2R63 [label="{게임 클리어 구현|{이정민|1}}"]
+    M [label="게임 구현 완료"]
+        C2R61 -> C2R63 -> M
+        C2R55 -> C2R61
+        C2R61 -> C2R56
+        C2R57
+        C2R58
+        C2R54
+        C2R59 -> C2R60
+    }
+    
+    C1R46 -> M
+    C1R53 -> C2R61
+    C1R48 -> C2R63
+    C1R44 -> C2R55
+    
+    
+    subgraph checkpoint_3 {
+        node [color ="red"]
+        C3R64 [label="{게임 음악 선정|{김준원|1}}"]
+    C3R65 [label="{파티클 및 음향 효과 적용|{김준원|1.5}}"]
+    C3R66 [label="{음악 재생|{김준원|1}}"]
+    C3R67 [label="{레벨 2 설계 및 제작|{이정민|4}}"]
+    C3R68 [label="{게임 클리어 테스팅|{이상규|1}}"]
+    C3R69 [label="{게임 실패 테스팅|{이상규|1}}"]
+    C3R70 [label="{Start, LevelSelect, LevelClear, LevelFail 화면 디자인|{이선재|2}}"]
+        C3R70
+        C3R67
+        C3R64 -> C3R66
+        C3R68
+        C3R69
+        C3R65
+    }
+    C2R59 -> C3R67
+    C2R63 -> C3R68
+    C2R57 -> C3R65
+    C2R58 -> C3R65
+    C4R71 [label="{레벨 3 설계 및 제작|{김동욱|4}}"]
+    C4R72 [label="{StartingScene 미화|{이선재|1.5}}"]
+    C4R73 [label="{LevelSelectScene 미화|{이선재|1.5}}"]
+    C4R74 [label="{LevelClearScene, LeverOverScene 미화|{이정민|2}}"]
+    C3R70 -> C4R72
+    C3R70 -> C4R73
+    C3R70 -> C4R74
+    C2R60 -> C4R71
+    subgraph cluster_checkpoint_4 {
+        label="Checkpoint 4"
+        C4R72 -> E
+        C4R73 -> E
+        C4R74 -> E
+        C4R71 -> E
+    }
+    E [label="{스프린트 3 회고 회의|{모두|0.5}}"]
+    
+}
